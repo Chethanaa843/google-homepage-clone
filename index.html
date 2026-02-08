@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Google</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="fade">
+    <div class="left">
+        <button onclick="toggleDark()">🌙</button>
+    </div>
+    <div class="right">
+        <a href="#">Gmail</a>
+        <a href="#">Images</a>
+        <span class="apps">☰</span>
+        <img class="profile"
+             src="https://www.gstatic.com/images/branding/product/1x/avatar_circle_blue_512dp.png">
+    </div>
+</header>
+
+<main class="fade">
+    <img class="logo"
+         src="https://www.google.com/images/branding/googlelogo/2x/googlelogo_color_272x92dp.png">
+
+    <div class="search-box">
+        <span>🔍</span>
+        <input type="text" id="searchInput" placeholder="Search Google or type a URL">
+        <span>🎤</span>
+    </div>
+
+    <div class="buttons">
+        <button onclick="googleSearch()">Google Search</button>
+        <button onclick="feelingLucky()">I'm Feeling Lucky</button>
+    </div>
+
+    <section class="shortcuts">
+        <div class="tile">📘 Gmail</div>
+        <div class="tile">▶ YouTube</div>
+        <div class="tile">🛒 Amazon</div>
+        <div class="tile">📚 Wikipedia</div>
+    </section>
+
+    <section class="trending">
+        <h4>Trending Searches</h4>
+        <p>IPL 2026 · AI Tools · BCA Projects · Java Roadmap</p>
+    </section>
+</main>
+
+<footer>
+    <p>India</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
